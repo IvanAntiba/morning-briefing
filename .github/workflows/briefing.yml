@@ -6,7 +6,8 @@
 # Minutes are deliberately odd (:07/:22/:37/:52): :00/:15/:30/:45 are GitHub's busiest
 # slots and the first it drops. Backup: a Claude scheduled task ("Briefing starter")
 # presses "Run workflow" each morning, so the robot no longer depends on this timer alone.
-# The same routine also voices Sensei, the weekday Japanese lesson (scripts/sensei_robot.py).
+# The same routine also voices Sensei, the Japanese lesson (scripts/sensei_robot.py), and
+# PropTech Butler, the daily industry podcast with its own feed (scripts/industry_robot.py).
 
 name: Voice morning briefing
 
@@ -71,8 +72,14 @@ jobs:
         if: ${{ !inputs.test && !inputs.audition && !inputs.sensei_audition }}
         run: python scripts/sensei_robot.py check
 
+      # PropTech Butler (industry podcast) also rides along; like Sensei, its steps never fail the run.
+      - name: Is a PropTech Butler episode waiting in Notion?
+        id: industry_check
+        if: ${{ !inputs.test && !inputs.audition && !inputs.sensei_audition }}
+        run: python scripts/industry_robot.py check
+
       - name: Fetch the current podcast folder
-        if: ${{ inputs.test || inputs.audition || inputs.sensei_audition || steps.check.outputs.found == 'true' || steps.sensei_check.outputs.found == 'true' }}
+        if: ${{ inputs.test || inputs.audition || inputs.sensei_audition || steps.check.outputs.found == 'true' || steps.sensei_check.outputs.found == 'true' || steps.industry_check.outputs.found == 'true' }}
         run: |
           git clone --quiet --depth 1 --branch pages \
             "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" site \
@@ -90,13 +97,19 @@ jobs:
         continue-on-error: true
         run: python scripts/sensei_robot.py build --site site
 
+      - name: Voice the PropTech Butler episode and update its feed
+        id: industry_build
+        if: ${{ steps.industry_check.outputs.found == 'true' }}
+        continue-on-error: true
+        run: python scripts/industry_robot.py build --site site
+
       - name: Sensei voice audition
         id: sensei_audition
         if: ${{ inputs.sensei_audition }}
         run: python scripts/sensei_robot.py audition --site site
 
       - name: Publish the podcast folder
-        if: ${{ steps.build.outputs.built == 'true' || steps.sensei_build.outputs.built == 'true' || steps.sensei_audition.outputs.built == 'true' }}
+        if: ${{ steps.build.outputs.built == 'true' || steps.sensei_build.outputs.built == 'true' || steps.sensei_audition.outputs.built == 'true' || steps.industry_build.outputs.built == 'true' }}
         working-directory: site
         run: |
           # One fresh commit each time, so the repo never piles up old audio.
@@ -117,12 +130,17 @@ jobs:
         continue-on-error: true
         run: python scripts/sensei_robot.py mark
 
+      - name: Tell Notion the PropTech Butler episode is done
+        if: ${{ steps.industry_build.outputs.built == 'true' }}
+        continue-on-error: true
+        run: python scripts/industry_robot.py mark
+
       # GitHub's own "pages build and deployment" can time out (it did on 10 Nov 2026), leaving the
       # episode in the `pages` branch but not on the public feed. This waits until the live feeds show
       # what we just pushed; if not, it pushes an empty commit to start a fresh deployment (up to 2x),
       # and finally leaves a note on today's Briefings row if it still isn't live.
       - name: Check the new episode is live (republish if not)
-        if: ${{ steps.build.outputs.built == 'true' || steps.sensei_build.outputs.built == 'true' || steps.sensei_audition.outputs.built == 'true' }}
+        if: ${{ steps.build.outputs.built == 'true' || steps.sensei_build.outputs.built == 'true' || steps.sensei_audition.outputs.built == 'true' || steps.industry_build.outputs.built == 'true' }}
         env:
           PUSH_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
         run: python scripts/verify_pages.py --site site --wait 300 --retries 2
@@ -130,6 +148,10 @@ jobs:
       - name: Leave a note on the Sensei lesson if it broke
         if: ${{ always() && steps.sensei_build.outcome == 'failure' }}
         run: python scripts/sensei_robot.py note --message "Voicing failed — see GitHub Actions log ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+
+      - name: Leave a note on the PropTech Butler episode if it broke
+        if: ${{ always() && steps.industry_build.outcome == 'failure' }}
+        run: python scripts/industry_robot.py note --message "Voicing failed — see GitHub Actions log ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
 
       - name: Leave a note in Notion if something broke
         if: ${{ failure() && !inputs.test && !inputs.audition && !inputs.sensei_audition }}

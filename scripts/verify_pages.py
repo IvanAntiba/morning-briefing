@@ -33,7 +33,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 MADRID = ZoneInfo("Europe/Madrid")
-FEEDS = ["feed.xml", "sensei/feed.xml"]
+FEEDS = ["feed.xml", "sensei/feed.xml", "proptech/feed.xml"]
 POLL_EVERY = 20  # seconds
 BUILD_DATE = re.compile(r"<lastBuildDate>(.*?)</lastBuildDate>", re.S)
 
