@@ -476,10 +476,19 @@ DESIGNED_VOICES = [
      "A deep, cold English male voice in his fifties: a slow, deliberate baritone with a flat, "
      "faintly metallic calm and theatrical gravitas; measured pauses, clipped precise diction, and a "
      "quiet, contemptuous amusement, as if every human problem were a small, predictable puzzle."),
+    ("Overmind, sardonic machine",
+     "A male voice in his forties or fifties: a smooth, resonant mid-range baritone with a faint "
+     "metallic coolness. Sardonic, theatrical and amused. Slow, deliberate, relishing delivery that "
+     "suddenly turns sharp and mocking, with dry pauses for effect. Cultured American accent, "
+     "philosophical gravitas, soft and almost gentle menace, never shouting; the calm of a mind that "
+     "finds human mistakes entertaining."),
     ("Assistant, polished London",
      "A composed British man in his early forties with a light, clear baritone and a polished London accent; "
      "crisp diction, effortlessly efficient, faintly sardonic but always courteous."),
 ]
+
+
+VOICE_LANGUAGE = {"Overmind, sardonic machine": "en-US"}   # everything else stays en-GB
 
 
 def list_library_voices() -> list[dict]:
@@ -522,7 +531,7 @@ def design_voice(name: str, prompt: str, existing: dict | None = None) -> str | 
         return vid
     body = {"store": True, "voice": {
         "type": "prompted", "model": GEMINI_MODEL, "display_name": f"Briefing — {name}",
-        "gender": "male", "language_code": "en-GB", "prompted": {"input": prompt}}}
+        "gender": "male", "language_code": VOICE_LANGUAGE.get(name, "en-GB"), "prompted": {"input": prompt}}}
     r = post_with_retry("https://generativelanguage.googleapis.com/v1beta/voices", gemini_headers(), body, tries=2)
     if r is None or not r.ok:
         log(f"Voice design '{name}' failed: {getattr(r, 'status_code', '?')} {getattr(r, 'text', '')[:300]}")

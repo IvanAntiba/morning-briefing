@@ -8,7 +8,7 @@ feed (overmind/feed.xml), so it shows up as its own show in the podcast app. Eac
   1. asks Notion "is there an Overmind episode marked 'Script ready'?"
      (today's or yesterday's, so a late one still gets voiced)
   2. if yes, reads the 'Audio script' part of the page and voices it with its OWN designed
-     Gemini voice ("Overmind, cold baritone"), Edge backup voice if Gemini fails
+     Gemini voice ("Overmind, sardonic machine"), Edge backup voice if Gemini fails
   3. adds the MP3 to The Overmind feed
   4. marks the Notion row as 'Voiced' with a link to the episode
 
@@ -41,7 +41,7 @@ from briefing_robot import (  # noqa: E402
 DIGEST_DATABASE_ID = os.environ.get("DIGEST_DATABASE_ID") or "429df18fb64081af8663d7279576d7ea"
 FEED_DIR = "overmind"
 FEED_TITLE = os.environ.get("DIGEST_PODCAST_TITLE") or "The Overmind"
-DIGEST_VOICE = os.environ.get("OVERMIND_VOICE") or "design:Overmind, cold baritone"
+DIGEST_VOICE = os.environ.get("OVERMIND_VOICE") or "design:Overmind, sardonic machine"
 DIGEST_EDGE_VOICE = os.environ.get("OVERMIND_EDGE_VOICE") or "en-US-ChristopherNeural"  # deep, authoritative backup
 KEEP_EPISODES = 30
 RESULT_FILE = Path("digest_result.json")
