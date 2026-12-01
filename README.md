@@ -39,3 +39,18 @@ Claude's scheduled task *Sensei writer* writes the lesson into the Notion **Less
 Feed address: `https://ivanantiba.github.io/morning-briefing/sensei/feed.xml`
 The robot's Notion connection ("Briefing robot") must be added to the Sensei page in Notion. Sensei steps never fail the run, so a Sensei problem can't stop the briefing.
 Optional variables: `SENSEI_DATABASE_ID`, `SENSEI_VOICE_ES`, `SENSEI_VOICE_JA`, `SENSEI_RATE_ES` (default +5%), `SENSEI_RATE_JA` (default -15%).
+
+## The Overmind (work Slack digest podcast)
+
+The same routine also voices **The Overmind**: a spoken version of the Slack digest that Iván's work Claude account saves in Notion about three times a week.
+Claude's scheduled task *Overmind writer* (06:34 and 07:34 Madrid) looks for a new "Slack digest — …" page, writes a script sized to the content (about 5–15 minutes) into the Notion **Episodes** database (under Morning Briefing → The Overmind), and this robot voices it with its own designed Gemini voice ("Overmind, cold baritone"; Edge *en-US-ChristopherNeural* as backup).
+
+| Piece | What it is |
+|---|---|
+| `scripts/digest_robot.py` | Reads the episode, voices it, updates the Overmind feed (copy of the PropTech Butler robot) |
+| `assets/overmind-cover.png` | Cover art |
+| `overmind/` folder on `pages` | The published podcast (feed + last 30 episodes) |
+
+Feed address: `https://ivanantiba.github.io/morning-briefing/overmind/feed.xml`
+Database id (code default, override with variable `DIGEST_DATABASE_ID`): `429df18fb64081af8663d7279576d7ea`. Optional variables: `OVERMIND_VOICE`, `OVERMIND_EDGE_VOICE`, `DIGEST_PODCAST_TITLE`.
+**Privacy:** the digest holds work-confidential content and this feed is public (unlisted). Iván accepted that on 1 Dec 2026; episode titles and the feed description stay generic. Gemini quota: each ~1,200 words uses one voice request of the free tier's 10 per day, shared with the other shows.

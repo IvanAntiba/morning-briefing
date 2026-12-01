@@ -302,10 +302,10 @@ def gemini_chunk(text: str, voice: str | None = None) -> bytes:
     raise RuntimeError("Gemini failed -> " + " | ".join(errors))
 
 
-def edge_chunk(text: str) -> bytes:
+def edge_chunk(text: str, voice: str | None = None) -> bytes:
     import edge_tts
     tmp = Path("edge_chunk.mp3")
-    asyncio.run(edge_tts.Communicate(text, EDGE_VOICE, rate="-5%").save(str(tmp)))
+    asyncio.run(edge_tts.Communicate(text, voice or EDGE_VOICE, rate="-5%").save(str(tmp)))
     pcm = ffmpeg_to_pcm(tmp.read_bytes())
     tmp.unlink(missing_ok=True)
     return pcm
@@ -324,16 +324,19 @@ def resolve_voice(voice: str) -> tuple[str, str]:
     return FALLBACK_GEMINI_VOICE, FALLBACK_GEMINI_VOICE
 
 
-def voice_all(chunks: list[dict]) -> tuple[bytes, str]:
+def voice_all(chunks: list[dict], voice: str | None = None, edge_voice: str | None = None) -> tuple[bytes, str]:
+    """Voice every chunk. `voice` / `edge_voice` let a show use its own voices; the default
+    (None) keeps the morning briefing's voices, so existing shows are unchanged."""
     silence = lambda s: b"\x00\x00" * int(SAMPLE_RATE * s)
     engines = []
     if os.environ.get("GEMINI_API_KEY"):
         try:
-            vid, label = resolve_voice(GEMINI_VOICE)
+            vid, label = resolve_voice(voice or GEMINI_VOICE)
             engines.append(("Gemini " + label, lambda text, _v=vid: gemini_chunk(text, voice=_v)))
         except DailyQuotaUsed as e:
             log(f"Skipping Gemini: {e}")
-    engines.append(("Edge " + EDGE_VOICE, edge_chunk))
+    _edge = edge_voice or EDGE_VOICE
+    engines.append(("Edge " + _edge, lambda text, _e=_edge: edge_chunk(text, _e)))
     last_error = None
     for name, fn in engines:
         try:
@@ -469,6 +472,10 @@ DESIGNED_VOICES = [
     ("Butler, Received Pronunciation",
      "A refined English man in his late forties with a smooth, mid-low baritone and impeccable "
      "Received Pronunciation; unhurried, precise and quietly amused, with dry understated warmth."),
+    ("Overmind, cold baritone",
+     "A deep, cold English male voice in his fifties: a slow, deliberate baritone with a flat, "
+     "faintly metallic calm and theatrical gravitas; measured pauses, clipped precise diction, and a "
+     "quiet, contemptuous amusement, as if every human problem were a small, predictable puzzle."),
     ("Assistant, polished London",
      "A composed British man in his early forties with a light, clear baritone and a polished London accent; "
      "crisp diction, effortlessly efficient, faintly sardonic but always courteous."),
