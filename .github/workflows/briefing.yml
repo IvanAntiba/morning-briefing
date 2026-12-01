@@ -1,6 +1,7 @@
 # The robot's daily routine.
 # GitHub wakes it every 15 minutes on every morning, weekends included (times below are UTC:
-# 04:00–08:45 UTC = 05:00–09:45 Madrid in winter, 06:00–10:45 in summer).
+# 04:00–09:52 UTC = 05:00–10:52 Madrid in winter, 06:00–11:52 in summer; the window runs past 09:00
+# Madrid so The Overmind, which is written after the Gemini quota reset, still gets voiced).
 # Most runs just check Notion, find nothing, and stop in ~20 seconds.
 # GitHub can start scheduled runs late (or skip them), which is why it checks so often.
 # Minutes are deliberately odd (:07/:22/:37/:52): :00/:15/:30/:45 are GitHub's busiest
@@ -14,7 +15,7 @@ name: Voice morning briefing
 
 on:
   schedule:
-    - cron: "7,22,37,52 4-8 * * *"
+    - cron: "7,22,37,52 4-9 * * *"
   workflow_dispatch:
     inputs:
       test:
