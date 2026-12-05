@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PropTech Butler</title>
+    <link>https://ivanantiba.github.io/morning-briefing/proptech/</link>
+    <atom:link href="https://ivanantiba.github.io/morning-briefing/proptech/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private daily briefing on real estate, proptech, computer vision and AI, with one US real estate concept explained in every episode. Not listed in podcast directories.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 05:51:40 +0000</lastBuildDate>
+    <itunes:author>Claude</itunes:author>
+    <itunes:image href="https://ivanantiba.github.io/morning-briefing/proptech/cover.png"/>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>PropTech Butler — Sat 5 Dec 2026 · What is RESO's Data Dictionary?</title>
+      <description>PropTech Butler: industry news plus one concept explained. Voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">proptech-20261205065136-5</guid>
+      <pubDate>Sat, 05 Dec 2026 06:51:36 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/proptech/episodes/2026-12-05-065136-dbbd94.mp3" length="10025900" type="audio/mpeg"/>
+      <itunes:duration>00:20:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>PropTech Butler — Fri 4 Dec 2026 · What are IDX and VOW?</title>
+      <description>PropTech Butler: industry news plus one concept explained. Voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">proptech-20261204080321-4</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:21 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/proptech/episodes/2026-12-04-080321-d314df.mp3" length="10191020" type="audio/mpeg"/>
+      <itunes:duration>00:21:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>PropTech Butler — Thu 3 Dec 2026 · Who pays the buyer's agent now?</title>
+      <description>PropTech Butler: industry news plus one concept explained. Voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">proptech-20261203171841-3</guid>
+      <pubDate>Thu, 03 Dec 2026 17:18:41 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/proptech/episodes/2026-12-03-171841-068b4a.mp3" length="9818924" type="audio/mpeg"/>
+      <itunes:duration>00:20:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>PropTech Butler — Wed 2 Dec 2026 · Brokers, agents and Realtors: who's who?</title>
+      <description>PropTech Butler: industry news plus one concept explained. Voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">proptech-20261202065146-2</guid>
+      <pubDate>Wed, 02 Dec 2026 06:51:46 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/proptech/episodes/2026-12-02-065146-d65e77.mp3" length="10521260" type="audio/mpeg"/>
+      <itunes:duration>00:21:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>PropTech Butler — Tue 1 Dec 2026 · What is an MLS?</title>
+      <description>PropTech Butler: industry news plus one concept explained. Voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">proptech-20261201065035-1</guid>
+      <pubDate>Tue, 01 Dec 2026 06:50:35 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/proptech/episodes/2026-12-01-065035-f1ba8d.mp3" length="9843884" type="audio/mpeg"/>
+      <itunes:duration>00:20:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>PropTech Butler — Welcome</title>
+      <description>PropTech Butler: industry news plus one concept explained. Voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">proptech-20261130093149-0</guid>
+      <pubDate>Mon, 30 Nov 2026 09:31:49 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/proptech/episodes/2026-11-30-093149-7d67de.mp3" length="569516" type="audio/mpeg"/>
+      <itunes:duration>00:01:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
