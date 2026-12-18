@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Overmind</title>
+    <link>https://ivanantiba.github.io/morning-briefing/overmind/</link>
+    <atom:link href="https://ivanantiba.github.io/morning-briefing/overmind/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private, spoken digest of selected channels. Not listed in podcast directories.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 03 Dec 2026 03:45:35 +0000</lastBuildDate>
+    <itunes:author>Claude</itunes:author>
+    <itunes:image href="https://ivanantiba.github.io/morning-briefing/overmind/cover.png"/>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Overmind — Wed 2 Dec 2026 · Slack digest</title>
+      <description>A spoken digest. Voiced by Gemini Overmind, sardonic machine (designed).</description>
+      <guid isPermaLink="false">overmind-20261203044532-1</guid>
+      <pubDate>Thu, 03 Dec 2026 04:45:32 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/overmind/episodes/2026-12-03-044532-e6c016.mp3" length="4675628" type="audio/mpeg"/>
+      <itunes:duration>00:09:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Overmind — Tue 1 Dec 2026 · Slack digest</title>
+      <description>A spoken digest. Voiced by Gemini Overmind, cold baritone (designed).</description>
+      <guid isPermaLink="false">overmind-20261201192222-0</guid>
+      <pubDate>Tue, 01 Dec 2026 19:22:22 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/overmind/episodes/2026-12-01-192222-76ef55.mp3" length="5726636" type="audio/mpeg"/>
+      <itunes:duration>00:11:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
