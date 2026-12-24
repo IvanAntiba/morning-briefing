@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Iván's Morning Briefing</title>
+    <link>https://ivanantiba.github.io/morning-briefing/</link>
+    <atom:link href="https://ivanantiba.github.io/morning-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private daily news briefing. Not listed in podcast directories.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 24 Dec 2026 05:48:09 +0000</lastBuildDate>
+    <itunes:author>Claude</itunes:author>
+    <itunes:image href="https://ivanantiba.github.io/morning-briefing/cover.png"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Briefing — Thu 24 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261224064802-14</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:02 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-24-064802-068e86.mp3" length="12558572" type="audio/mpeg"/>
+      <itunes:duration>00:26:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Wed 23 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261223065454-14</guid>
+      <pubDate>Wed, 23 Dec 2026 06:54:54 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-23-065454-7aa186.mp3" length="12450668" type="audio/mpeg"/>
+      <itunes:duration>00:25:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Tue 22 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261222064802-14</guid>
+      <pubDate>Tue, 22 Dec 2026 06:48:02 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-22-064802-8361e2.mp3" length="12218156" type="audio/mpeg"/>
+      <itunes:duration>00:25:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Mon 21 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261221064730-14</guid>
+      <pubDate>Mon, 21 Dec 2026 06:47:30 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-21-064730-77fa03.mp3" length="12302636" type="audio/mpeg"/>
+      <itunes:duration>00:25:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Fri 18 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261218064816-14</guid>
+      <pubDate>Fri, 18 Dec 2026 06:48:16 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-18-064816-440d12.mp3" length="12440300" type="audio/mpeg"/>
+      <itunes:duration>00:25:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Thu 17 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261217064803-14</guid>
+      <pubDate>Thu, 17 Dec 2026 06:48:03 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-17-064803-57bbbe.mp3" length="12234668" type="audio/mpeg"/>
+      <itunes:duration>00:25:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Wed 16 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261216064757-14</guid>
+      <pubDate>Wed, 16 Dec 2026 06:47:57 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-16-064757-778f18.mp3" length="11838764" type="audio/mpeg"/>
+      <itunes:duration>00:24:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Tue 15 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261215064804-14</guid>
+      <pubDate>Tue, 15 Dec 2026 06:48:04 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-15-064804-e639fe.mp3" length="12267500" type="audio/mpeg"/>
+      <itunes:duration>00:25:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Mon 14 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261214064819-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:48:19 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-14-064819-2a9487.mp3" length="12304940" type="audio/mpeg"/>
+      <itunes:duration>00:25:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Sun 13 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261213064748-14</guid>
+      <pubDate>Sun, 13 Dec 2026 06:47:48 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-13-064748-63a384.mp3" length="12016556" type="audio/mpeg"/>
+      <itunes:duration>00:25:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Sat 12 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261212064756-14</guid>
+      <pubDate>Sat, 12 Dec 2026 06:47:56 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-12-064756-0a7569.mp3" length="12349100" type="audio/mpeg"/>
+      <itunes:duration>00:25:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Fri 11 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261211064808-14</guid>
+      <pubDate>Fri, 11 Dec 2026 06:48:08 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-11-064808-1464e1.mp3" length="12190892" type="audio/mpeg"/>
+      <itunes:duration>00:25:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Thu 10 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261210064828-14</guid>
+      <pubDate>Thu, 10 Dec 2026 06:48:28 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-10-064828-8ddc35.mp3" length="12491756" type="audio/mpeg"/>
+      <itunes:duration>00:26:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Briefing — Wed 09 Dec 2026</title>
+      <description>Morning briefing, 5 sections, voiced by Gemini Butler, Received Pronunciation (designed).</description>
+      <guid isPermaLink="false">briefing-20261209064830-14</guid>
+      <pubDate>Wed, 09 Dec 2026 06:48:30 +0100</pubDate>
+      <enclosure url="https://ivanantiba.github.io/morning-briefing/episodes/2026-12-09-064830-d95f15.mp3" length="12840620" type="audio/mpeg"/>
+      <itunes:duration>00:26:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
